@@ -1,8 +1,3 @@
----
-editor_options:
-  markdown:
-    wrap: 72
----
 
 # Class Activity Summary – ADV
 
@@ -69,3 +64,5 @@ Fine-tuning helps adapt pre-trained models to specific tasks. Model
 selection, model loading, and processor loading are important steps in
 this process. LoRA makes fine-tuning more efficient by reducing the
 number of parameters that need to be trained.
+
+___
