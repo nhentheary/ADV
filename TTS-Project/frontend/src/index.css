@@ -1,0 +1,23 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f7f8f5;
+  color: #263b30;
+  font-family: 'Inter', 'Battambang', sans-serif;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

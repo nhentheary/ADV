@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+numpy==2.2.3
+omegaconf==2.3.0
+safetensors==0.5.2
+soundfile==0.12.1
+soxr==0.5.0.post1
+einx==0.3.0
+einops
+transformers==4.57.6

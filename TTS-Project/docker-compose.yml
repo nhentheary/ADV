@@ -1,0 +1,16 @@
+
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: khmer-tts-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./model:/models:ro
+      - ./Spark-TTS:/Spark-TTS:ro
+    environment:
+      MODEL_DIR: /models/spark_tts_khmer_llm
+      SPARK_TTS_DIR: /models/Spark-TTS-0.5B
+      SPARK_CODE_DIR: /Spark-TTS
+    restart: unless-stopped
