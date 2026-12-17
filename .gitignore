@@ -1,0 +1,18 @@
+# Python environments
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+
+# Model weights
+TTS-Project/model/**/*.safetensors
+TTS-Project/model/**/*.bin
+
+# macOS
+.DS_Store
+
+# Environment variables
+TTS-Project/.env
+
+# Nested Git metadata
+TTS-Project/Spark-TTS/.git/
